@@ -212,7 +212,7 @@ export default {
       showingMonth: new Date().getMonth() + 1, // getMonth() is zero-based
 
       fetchedData: undefined,
-      baseUrl: 'https://script.google.com/macros/s/AKfycbzsUUG9JKwvq5uo12P3YLMa4zJ1ue68VvhY6LooriLjkJCXLlanwl7GxsSCe7W7zgTMnA/exec',
+      baseUrl: 'https://script.google.com/macros/s/AKfycbyQ7Ihm9pbF-c6_sfh5m1CZdcLU6sShLT4HLxazuEMJFE3f2sOll5kfxJ4uPkpX1k6lWA/exec',
 
       vw: window.innerWidth,
       
@@ -398,7 +398,7 @@ export default {
             return {
                 id: `${dateStr}-${i}`,
                 title: e.title || "",
-                priest: e["priest "]?.trim() || "",
+                priest: (e["priest"] ?? e["priest "] ?? "").trim(),
                 location: e.location || "",
                 comment: e.comment || "",
 
