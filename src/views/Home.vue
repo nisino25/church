@@ -336,7 +336,7 @@ export default {
     },
 
     fetchData() {
-          const url = `${this.baseUrl}?callback=jsonpCallback&action=fetchData`;
+          const url = `/api/schedule?callback=jsonpCallback&action=fetchData`;
           const vm = this;
 
           window.jsonpCallback = function (res) {
